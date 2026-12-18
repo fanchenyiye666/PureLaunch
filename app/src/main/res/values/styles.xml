@@ -1,0 +1,10 @@
+<resources>
+    <string name="skip_description">切换应用后短时检查广告按钮。可读取控件、执行点击，并在增强点按开启时模拟轻触。内容不保存、不上传。无需快捷方式，可随时撤销授权。</string>
+    <style name="Theme.Pure" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#F5F7F2</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:colorAccent">#106751</item>
+    </style>
+</resources>

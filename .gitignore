@@ -1,0 +1,28 @@
+**/build/
+.gradle/
+.kotlin/
+.idea/
+local.properties
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+*.zip
+*.apks
+.env*
+keystore.properties
+signing.properties
+.test/
+__pycache__/
+*.pyc
+.DS_Store
+# Original classroom materials and device screenshots are kept local.
+PureLaunch.md
+docs/screenshots/
+docs/课堂演示.html
+docs/调研与测试.md
+docs/0.1-使用说明.md
+SHA256SUMS.txt
+# Previous classroom preview
+docs/v0.2/
